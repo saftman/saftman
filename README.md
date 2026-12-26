@@ -12,6 +12,7 @@ I build tools for live streaming, creator workflows, and Minecraft visuals. My r
 
 ## Open-source contributions
 
+- **module-script-html** — Documented cross-origin module recovery and checked how Chromium reports CDN responses with different headers. [Merged pull request](https://github.com/jeeem/module-script-html/pull/68)
 - **Musical Match Saga** — Fixed the First Match achievement so any real match counts, including in Zen mode. [Merged pull request](https://github.com/hannahro15/Musical-Match-Saga/pull/702)
 
 [Website](https://wappla.de/) · [Public pull requests](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Asaftman+is%3Amerged)
