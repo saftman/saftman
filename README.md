@@ -8,13 +8,13 @@ I build software that runs on your own devices. My projects cover live streaming
 
 I maintain [**StreamKit**](https://github.com/saftman/streamkit), a Python toolkit for IRL streaming. Check your bitrate, set up a MediaMTX relay and test your OBS connection from a local dashboard.
 
-[Downloads](https://github.com/saftman/streamkit/releases) · [Setup guide](https://github.com/saftman/streamkit/blob/main/docs/guides/first-stream.md) · [First issues](https://github.com/saftman/streamkit/labels/good%20first%20issue)
+[Downloads](https://github.com/saftman/streamkit/releases) · [Setup guide](https://github.com/saftman/streamkit/blob/main/docs/guides/first-stream.md) · [First issues](https://github.com/saftman/streamkit/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3Aclaimed+-label%3Aneeds-assignment+label%3A%22good+first+issue%22) · [Test the next release](https://github.com/saftman/streamkit/milestone/9)
 
 [![REALFIT](assets/realfit-aurora.webp)](https://github.com/saftman/realfit)
 
 I’m building [**REALFIT**](https://github.com/saftman/realfit), an offline Android fitness journal in Kotlin and Jetpack Compose. It reads steps from Health Connect and tracks seven-day goals for strength, cardio and focus.
 
-[Dev builds](https://github.com/saftman/realfit/actions/workflows/android.yml) · [Hardware tests](https://github.com/saftman/realfit/blob/main/docs/HARDWARE.md) · [Contributors](https://github.com/saftman/realfit/blob/main/CONTRIBUTORS.md)
+[Dev builds](https://github.com/saftman/realfit/actions/workflows/android.yml) · [Hardware tests](https://github.com/saftman/realfit/blob/main/docs/HARDWARE.md) · [First issues](https://github.com/saftman/realfit/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22) · [Contributors](https://github.com/saftman/realfit/blob/main/CONTRIBUTORS.md)
 
 <details>
 <summary>View REALFIT screenshots</summary>
