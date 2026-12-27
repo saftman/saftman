@@ -1,0 +1,41 @@
+name: Update open-source qualification section
+
+on:
+  schedule:
+    - cron: "47 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-qualification-section
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Update marked qualification section in README
+        run: node scripts/update-qualification-section.mjs
+
+      - name: Commit README changes
+        run: |
+          if git diff --quiet; then
+            echo "Profile README already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: refresh open-source qualification section"
+          git pull --rebase origin main
+          git push
