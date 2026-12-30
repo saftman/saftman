@@ -15,14 +15,14 @@ Transparent, automatically refreshed evidence for my open-source work and the [C
 | --- | --- | --- |
 | Dependent projects or packages | 17 dependent repositories; 1 dependent package | Not met |
 | Package downloads | 0 verified monthly downloads from owned published packages | Not met |
-| Merged pull requests in external repositories | 23 merged external pull requests in the last 12 months | Not met |
-| External contributors on one repository | Largest maintained repository: 11 unique external contributors with merged PRs in 12 months | Not met |
+| Merged pull requests in external repositories | 24 merged external pull requests in the last 12 months | Not met |
+| External contributors on one repository | Largest maintained repository: 12 unique external contributors with merged PRs in 12 months | Not met |
 | OpenSSF criticality score | No maintained repository appears in the official OpenSSF Criticality dataset snapshot | Not verified |
 | Recognized foundation or language project | No public-API verification; requires manual evidence | Not verified |
 
-**General checks:** account created 2021-03-04 (5.82 years old); 89 qualifying public events in the last 90 days; 7 OSI-licensed source repositories. Manual attestation is still required for age, residence, good standing and Anthropic-relationship eligibility.
+**General checks:** account created 2021-03-04 (5.82 years old); 88 qualifying public events in the last 90 days; 7 OSI-licensed source repositories. Manual attestation is still required for age, residence, good standing and Anthropic-relationship eligibility.
 
-**Overall:** No numeric threshold route is verified by public data. The program is discretionary; the Ecosystem Impact Track and general manual requirements need review before applying. [Detailed report](https://github.com/saftman/open-source-qualification/blob/main/report.md) · [Raw data](https://github.com/saftman/open-source-qualification/blob/main/data/summary.json) · Refreshed 2026-12-29.
+**Overall:** No numeric threshold route is verified by public data. The program is discretionary; the Ecosystem Impact Track and general manual requirements need review before applying. [Detailed report](https://github.com/saftman/open-source-qualification/blob/main/report.md) · [Raw data](https://github.com/saftman/open-source-qualification/blob/main/data/summary.json) · Refreshed 2026-12-30.
 <!-- open-source-qualification:end -->
 
 [![StreamKit](assets/streamkit-signal.webp)](https://github.com/saftman/streamkit)
