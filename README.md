@@ -20,9 +20,9 @@ Transparent, automatically refreshed evidence for my open-source work and the [C
 | OpenSSF criticality score | No maintained repository appears in the official OpenSSF Criticality dataset snapshot | Not verified |
 | Recognized foundation or language project | No public-API verification; requires manual evidence | Not verified |
 
-**General checks:** account created 2021-03-04 (5.83 years old); 85 qualifying public events in the last 90 days; 7 OSI-licensed source repositories. Manual attestation is still required for age, residence, good standing and Anthropic-relationship eligibility.
+**General checks:** account created 2021-03-04 (5.83 years old); 203 qualifying public events in the last 90 days; 7 OSI-licensed source repositories. Manual attestation is still required for age, residence, good standing and Anthropic-relationship eligibility.
 
-**Overall:** No numeric threshold route is verified by public data. The program is discretionary; the Ecosystem Impact Track and general manual requirements need review before applying. [Detailed report](https://github.com/saftman/open-source-qualification/blob/main/report.md) · [Raw data](https://github.com/saftman/open-source-qualification/blob/main/data/summary.json) · Refreshed 2027-01-01.
+**Overall:** No numeric threshold route is verified by public data. The program is discretionary; the Ecosystem Impact Track and general manual requirements need review before applying. [Detailed report](https://github.com/saftman/open-source-qualification/blob/main/report.md) · [Raw data](https://github.com/saftman/open-source-qualification/blob/main/data/summary.json) · Refreshed 2027-01-02.
 <!-- open-source-qualification:end -->
 
 [![StreamKit](assets/streamkit-signal.webp)](https://github.com/saftman/streamkit)
